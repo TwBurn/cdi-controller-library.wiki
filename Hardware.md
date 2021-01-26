@@ -1,1 +1,0 @@
-# USB to CD-i
